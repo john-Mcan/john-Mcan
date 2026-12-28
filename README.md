@@ -2,8 +2,8 @@
 
 Soy John, desarrollador full-stack en Chile.
 
-- Mis proyectos personales: [Apolo](https://apolo.johnmcan.dev) - [NEX](https://nex-radio.com) - [vriza](https://vriza.cl) - [extan](https://extan.johnmcan.dev)
-- Trabajo en [UPG](https://upg.cl)
+- Mis proyectos personales: [Apolo](https://apolo.johnmcan.dev) - [NEX](https://nex-radio.com) - [extan](https://extan.johnmcan.dev)
+- Trabajo en [UPG](https://upg.cl) - [vriza](https://vriza.cl) 
 - Más info en: [johnmcan.dev](https://johnmcan.dev)
 
 #### Stack que he trabajado:
