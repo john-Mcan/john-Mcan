@@ -2,11 +2,11 @@
 
 Soy John, desarrollador full-stack en Chile.
 
-- Mis proyectos personales: [Revra](https://revra.io) - [NEX](https://nex-radio.com) - [vriza](https://vriza.cl) - [extan](https://extan.johnmcan.dev)
+- Mis proyectos personales: [Apolo](https://apolo.johnmcan.dev) - [NEX](https://nex-radio.com) - [vriza](https://vriza.cl) - [extan](https://extan.johnmcan.dev)
 - Trabajo en [UPG](https://upg.cl)
 - Más info en: [johnmcan.dev](https://johnmcan.dev)
 
-#### Stack
+#### Stack que he trabajado:
 
 - TypeScript, JavaScript, Dart, C#
 - Next.js, React, Astro, Flutter
